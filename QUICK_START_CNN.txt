@@ -1,0 +1,84 @@
+╔════════════════════════════════════════════════════════════════╗
+║     FASHION-MNIST DASHBOARD - QUICK START GUIDE (CNN)          ║
+╚════════════════════════════════════════════════════════════════╝
+
+🎯 GOAL: Train both MLP and CNN models, then use them for predictions
+
+📋 COMPLETE WORKFLOW:
+
+1️⃣  ACTIVATE VIRTUAL ENVIRONMENT
+    Command: .\venv\Scripts\activate.ps1
+
+2️⃣  RUN STREAMLIT APP
+    Command: streamlit run app.py
+    Browser opens at: http://localhost:8501
+
+3️⃣  LOAD DATASET (Dataset Explorer)
+    Click: 📥 Load Dataset button
+    Wait: ~1-2 minutes for download
+    Result: ✅ Dataset loaded successfully
+
+4️⃣  CONFIGURE MODEL (Model Configuration)
+    Set these values:
+    • Model Type: MLP (first)
+    • Epochs: 10 (for quick test)
+    • Batch Size: 32
+    • Learning Rate: 0.001
+
+5️⃣  TRAIN MLP (Training Dashboard)
+    Click: 🎯 Start Training button
+    Monitor: See epoch progress
+    Wait: ~1-2 minutes
+    Result: Model saved to saved_models/mlp_model.h5
+
+6️⃣  SWITCH TO CNN (Model Configuration)
+    Change Model Type from MLP to CNN
+    Keep same settings as above
+
+7️⃣  TRAIN CNN (Training Dashboard)
+    Click: 🎯 Start Training button
+    Wait: ~3-5 minutes (CNN takes longer)
+    Result: Model saved to saved_models/cnn_model.h5
+
+8️⃣  NOW USE BOTH MODELS (Prediction Page)
+    ✅ Dropdown NOW shows: [MLP] and [CNN]
+    Select each model and make predictions!
+    Upload custom images or test with random samples
+
+═══════════════════════════════════════════════════════════════════
+
+⏱️  ESTIMATED TIME:
+    • MLP Training: 1-2 minutes
+    • CNN Training: 3-5 minutes
+    • Dataset Loading: 1-2 minutes
+    TOTAL: ~5-10 minutes for complete workflow
+
+💡 TIPS:
+    • Use fewer epochs (5-10) for quick testing
+    • CNN is slower but more accurate
+    • MLP is faster for baseline comparison
+    • Use CPU OK - will work fine on CPU
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 QUICK COMMAND:
+    .\venv\Scripts\activate.ps1 ; streamlit run app.py
+
+📊 EXPECTED RESULTS:
+    MLP: ~88-90% accuracy
+    CNN: ~92-94% accuracy
+
+❓ FAQ:
+    Q: Why is CNN not in Prediction dropdown?
+    A: You must train CNN model first in Training Dashboard
+    
+    Q: Can I use both models together?
+    A: Yes! Train both, then compare them in Prediction page
+    
+    Q: How long does training take?
+    A: MLP ~1-2 min, CNN ~3-5 min (depends on epochs)
+    
+    Q: Can I use fewer epochs?
+    A: Yes! Start with 5-10 epochs for testing
+
+═══════════════════════════════════════════════════════════════════
